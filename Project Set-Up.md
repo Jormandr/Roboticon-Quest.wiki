@@ -1,0 +1,3 @@
+To import this project into Eclipse (IntelliJ untested by us, but should work; was used by Fractal et al. forkers) use `Filer -> Import -> Gradle -> Gradle Project`, select the project root, then just click through the dialogs
+
+While almost all development will be in `Roboticon-Quest-core`, to run, right click on `Roboticon-Quest-desktop` and select `Run As -> Java Application -> Desktop Launcher`. You may need to set the run directory to the assets folder - From the `Run As` menu, select `Run Configurations`, then use the `Arguments` tab to set a custom working directory of `${workspace_loc:Roboticon-Quest-core/assets}`
